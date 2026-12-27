@@ -1,0 +1,225 @@
+drug,targets,pathways,n_targets,n_pathways
+"Tanespimycin","HSP90AA1","Protein stability and degradation",1,1
+"VX-702","MAPK14","JNK and p38 signaling",1,1
+"Motesanib","KDR;RET;KIT;PDGFRA","RTK signaling",4,1
+"KU-55933","ATM","Genome integrity",1,1
+"Elesclomol","HSP90AA1","Protein stability and degradation",1,1
+"Afatinib","EGFR;ERBB2","EGFR signaling",2,1
+"Vismodegib","SMO","",1,0
+"PLX-4720","BRAF","ERK MAPK signaling",1,1
+"BX796","","",0,0
+"NU7441","PRKDC","Genome integrity",1,1
+"SL0101","RPS6KA1;AURKB;PIM1;PIM3","",4,0
+"Doramapimod","MAPK14;MAPK9","JNK and p38 signaling",2,1
+"JNK Inhibitor VIII","MAPK8","JNK and p38 signaling",1,1
+"681640","WEE1;CHEK1","Cell cycle",2,1
+"Nutlin-3a (-)","MDM2","p53 pathway",1,1
+"PD173074","FGFR1;FGFR2;FGFR3","RTK signaling",3,1
+"ZM447439","AURKA;AURKB","Mitosis",2,1
+"RO-3306","CDK1","Cell cycle",1,1
+"MK-2206","AKT1;AKT2","PI3K/MTOR signaling",2,1
+"Palbociclib","CDK4;CDK6","Cell cycle",2,1
+"Dactolisib","PIK3CA;MTOR","PI3K/MTOR signaling",2,1
+"Pictilisib","PIK3CA","PI3K/MTOR signaling",1,1
+"AZD8055","MTOR","PI3K/MTOR signaling",1,1
+"PD0325901","MAP2K1;MAP2K2","ERK MAPK signaling",2,1
+"SB590885","BRAF","ERK MAPK signaling",1,1
+"Selumetinib","MAP2K1;MAP2K2","ERK MAPK signaling",2,1
+"AZD6482","PIK3CB","PI3K/MTOR signaling",1,1
+"CCT007093","PPM1D","Cell cycle",1,1
+"EHT-1864","RAC1;RAC2;RAC3","Cytoskeleton",3,1
+"Avagacestat","","",0,0
+"BMS-536924","IGF1R;INSR","IGF1R signaling",2,1
+"Cetuximab","EGFR","EGFR signaling",1,1
+"PF-4708671","RPS6KB1","PI3K/MTOR signaling",1,1
+"Serdemetan","MDM2","p53 pathway",1,1
+"HG-5-113-01","AURKA","Mitosis",1,1
+"HG-5-88-01","MAP3K7;MAP4K2","",2,0
+"TW 37","BCL2;BCL2L1;MCL1","Apoptosis regulation",3,1
+"XMD11-85h","LRRK2;MAPK7","",2,0
+"ZG-10","MAPK8","JNK and p38 signaling",1,1
+"XMD8-92","MAPK7","ERK MAPK signaling",1,1
+"QL-VIII-58","MTOR;ATR","",2,0
+"CCT-018159","HSP90AA1","Protein stability and degradation",1,1
+"Rucaparib","PARP1;PARP2","Genome integrity",2,1
+"GSK269962A","ROCK1;ROCK2","Cytoskeleton",2,1
+"SB-505124","","",0,0
+"Tamoxifen","ESR1","Hormone-related",1,1
+"QL-XII-61","BMX;BTK","",2,0
+"JQ1","BRD2;BRD3;BRD4;BRDT","Chromatin other",4,1
+"PFI-1","BRD4","Chromatin other",1,1
+"IOX2","EGLN1","",1,0
+"UNC0638","","Chromatin histone methylation",0,1
+"YK-4-279","","",0,0
+"CHIR-99021","GSK3A;GSK3B","WNT signaling",2,1
+"(5Z)-7-Oxozeaenol","MAP3K7","",1,0
+"Piperlongumine","","",0,0
+"Daporinad","NAMPT","Metabolism",1,1
+"Talazoparib","PARP1;PARP2","Genome integrity",2,1
+"rTRAIL","","Apoptosis regulation",0,1
+"UNC1215","L3MBTL3","Chromatin other",1,1
+"SGC0946","DOT1L","Chromatin histone methylation",1,1
+"XAV939","TNKS2","WNT signaling",1,1
+"PLX-4720_repl_1371","BRAF","ERK MAPK signaling",1,1
+"Trametinib","MAP2K1;MAP2K2","ERK MAPK signaling",2,1
+"Dabrafenib","BRAF","ERK MAPK signaling",1,1
+"Temozolomide","","DNA replication",0,1
+"Afatinib_repl_1377","EGFR;ERBB2","EGFR signaling",2,1
+"Bleomycin (50 uM)","","DNA replication",0,1
+"SN-38","TOP1","DNA replication",1,1
+"Olaparib","PARP1;PARP2","Genome integrity",2,1
+"Selumetinib_repl_1498","MAP2K1;MAP2K2","ERK MAPK signaling",2,1
+"Bicalutamide","AR","Hormone-related",1,1
+"Refametinib","MAP2K1;MAP2K2","ERK MAPK signaling",2,1
+"Pictilisib_repl_1527","PIK3CA","PI3K/MTOR signaling",1,1
+"Pevonedistat","","",0,0
+"Doxorubicin","","DNA replication",0,1
+"Etoposide","","DNA replication",0,1
+"Gemcitabine","","DNA replication",0,1
+"Mitomycin-C","","DNA replication",0,1
+"Vinorelbine","","Mitosis",0,1
+"NSC-87877","PTPN6;PTPN11","",2,0
+"Bicalutamide_repl_150","AR","Hormone-related",1,1
+"QS11","ARFGAP1","",1,0
+"CP466722","ATM","Genome integrity",1,1
+"Midostaurin","PRKCA;NEK2;FLT1;FGR","",4,0
+"CHIR-99021_repl_154","GSK3A;GSK3B","WNT signaling",2,1
+"Ponatinib","ABL1;PDGFRA;KDR;FGFR1;SRC;TEK;FLT3","",7,0
+"AZD6482_repl_156","PIK3CB","PI3K/MTOR signaling",1,1
+"JNK-9L","MAPK9;MAPK10","JNK and p38 signaling",2,1
+"PF-562271","PTK2;PTK2B","Cytoskeleton",2,1
+"HG6-64-1","BRAF","ERK MAPK signaling",1,1
+"JQ1_repl_163","BRD2;BRD3;BRD4;BRDT","Chromatin other",4,1
+"JQ12","HDAC1;HDAC2","Chromatin histone acetylation",2,1
+"DMOG","EGLN1","Metabolism",1,1
+"FTI-277","","",0,0
+"OSU-03012","PDPK1","Metabolism",1,1
+"Shikonin","","",0,0
+"AKT inhibitor VIII","AKT1;AKT2;AKT3","PI3K/MTOR signaling",3,1
+"Embelin","XIAP","Apoptosis regulation",1,1
+"FH535","","",0,0
+"PAC-1","","Apoptosis regulation",0,1
+"IPA-3","PAK1","Cytoskeleton",1,1
+"GSK650394","SGK2;SGK3","",2,0
+"BAY-61-3606","SYK","",1,0
+"5-Fluorouracil","","",0,0
+"Thapsigargin","","",0,0
+"Obatoclax Mesylate","BCL2;BCL2L1;BCL2L2;MCL1","Apoptosis regulation",4,1
+"BMS-754807","IGF1R;INSR","RTK signaling",2,1
+"Linsitinib","IGF1R","IGF1R signaling",1,1
+"Bexarotene","","",0,0
+"Bleomycin","","DNA replication",0,1
+"LFM-A13","BTK","",1,0
+"GW-2580","CSF1R","RTK signaling",1,1
+"Luminespib","HSP90AA1","Protein stability and degradation",1,1
+"Phenformin","","",0,0
+"Bryostatin 1","PRKCA","",1,0
+"Pazopanib","CSF1R;KIT;PDGFRA;PDGFRB","RTK signaling",4,1
+"Dacinostat","HDAC1","Chromatin histone acetylation",1,1
+"Epothilone B","","Mitosis",0,1
+"GSK1904529A","IGF1R;INSR","RTK signaling",2,1
+"BMS-345541","CHUK;IKBKB","",2,0
+"Tipifarnib","","",0,0
+"Avagacestat_repl_205","","",0,0
+"Ruxolitinib","JAK1;JAK2","",2,0
+"AS601245","MAPK8;MAPK9","JNK and p38 signaling",2,1
+"Ispinesib Mesylate","KIF11","Mitosis",1,1
+"TL-2-105","","",0,0
+"AT-7519","CDK1;CDK2;CDK4;CDK6;CDK9","Cell cycle",5,1
+"TAK-715","MAPK14;MAPK11","JNK and p38 signaling",2,1
+"BX-912","PDPK1","Metabolism",1,1
+"ZSTK474","PIK3CA","PI3K/MTOR signaling",1,1
+"AS605240","PIK3CG","PI3K/MTOR signaling",1,1
+"Genentech Cpd 10","AURKA;AURKB","Mitosis",2,1
+"GSK1070916","AURKA;AURKC","Mitosis",2,1
+"AKT inhibitor VIII_repl_228","AKT1;AKT2;AKT3","PI3K/MTOR signaling",3,1
+"Enzastaurin","PRKCB","",1,0
+"GSK429286A","ROCK1;ROCK2","Cytoskeleton",2,1
+"FMK","RPS6KA1","",1,0
+"QL-XII-47","BTK;BMX","",2,0
+"Idelalisib","PIK3CD","PI3K/MTOR signaling",1,1
+"UNC0638_repl_245","","Chromatin histone methylation",0,1
+"Cabozantinib","KDR;MET;RET;KIT;FLT1;FLT3;FLT4;TEK;AXL","RTK signaling",9,1
+"WZ3105","SRC;ROCK2;NTRK2;FLT3;IRAK1","",5,0
+"XMD14-99","ALK;CDK7;LTK","",3,0
+"Quizartinib","FLT3","RTK signaling",1,1
+"CP724714","ERBB2","EGFR signaling",1,1
+"JW-7-24-1","LCK","",1,0
+"NPK76-II-72-1","PLK3","Cell cycle",1,1
+"STF-62247","","",0,0
+"NG-25","MAP3K7;MAP4K2","",2,0
+"TL-1-85","MAP3K7;MAP4K2","",2,0
+"VX-11e","MAPK1","ERK MAPK signaling",1,1
+"FR-180204","MAPK3;MAPK1","ERK MAPK signaling",2,1
+"Tubastatin A","HDAC1;HDAC6;HDAC8","Chromatin histone acetylation",3,1
+"Zibotentan","","",0,0
+"Sepantronium bromide","BIRC5","Apoptosis regulation",1,1
+"NSC-207895","MDM4","p53 pathway",1,1
+"VNLG/124","HDAC1","Chromatin histone acetylation",1,1
+"AR-42","HDAC1","Chromatin histone acetylation",1,1
+"CUDC-101","EGFR;ERBB2","",2,0
+"Belinostat","HDAC1","Chromatin histone acetylation",1,1
+"I-BET-762","BRD2;BRD3;BRD4","Chromatin other",3,1
+"CAY10603","HDAC1;HDAC6","Chromatin histone acetylation",2,1
+"Linifanib","FLT1;KDR;FLT4;CSF1R;FLT3;KIT","RTK signaling",6,1
+"BIX02189","MAP2K5;MAPK7","ERK MAPK signaling",2,1
+"Alectinib","ALK","RTK signaling",1,1
+"Pelitinib","EGFR","EGFR signaling",1,1
+"Omipalisib","PIK3CA;MTOR","PI3K/MTOR signaling",2,1
+"KIN001-236","HDAC6;HDAC10","Chromatin histone acetylation",2,1
+"KIN001-244","PDPK1","",1,0
+"WHI-P97","JAK3","",1,0
+"KIN001-260","CDC7","DNA replication",1,1
+"KIN001-266","CDC7","DNA replication",1,1
+"Masitinib","KIT;PDGFRA;PDGFRB","RTK signaling",3,1
+"Amuvatinib","KIT;PDGFRA;FLT3","RTK signaling",3,1
+"MPS-1-IN-1","TTK","Mitosis",1,1
+"NVP-BHG712","EPHB4;BRAF;SRC;ABL1","",4,0
+"OSI-930","KIT;KDR","RTK signaling",2,1
+"OSI-027","MTOR","PI3K/MTOR signaling",1,1
+"CX-5461","","",0,0
+"PHA-793887","CDK2;CDK7;CDK5","Cell cycle",3,1
+"PI-103","PIK3CA;DAPK3;CLK4;PIM3;HIPK2","",5,0
+"PIK-93","","PI3K/MTOR signaling",0,1
+"SB52334","TGFBR1","RTK signaling",1,1
+"TPCA-1","IKBKB","",1,0
+"Fedratinib","JAK2","",1,0
+"WIKI4","TNKS2","WNT signaling",1,1
+"Y-39983","ROCK1","Cytoskeleton",1,1
+"YM201636","PIKFYVE","PI3K/MTOR signaling",1,1
+"Tivozanib","FLT1;KDR;FLT4;PDGFRA;KIT","RTK signaling",5,1
+"GSK690693","AKT1;AKT2;AKT3","PI3K/MTOR signaling",3,1
+"QL-XI-92","DDR1","Cytoskeleton",1,1
+"XMD13-2","CDC42BPB","Cytoskeleton",1,1
+"QL-X-138","BTK","",1,0
+"XMD15-27","CAMK2A","",1,0
+"T0901317","NR1H3;NR1H4","",2,0
+"Selisistat","SIRT1","Chromatin histone acetylation",1,1
+"THZ-2-49","CDK9","Cell cycle",1,1
+"KIN001-270","CDK9","",1,0
+"AICA Ribonucleotide","","Metabolism",0,1
+"Camptothecin","TOP1","DNA replication",1,1
+"Vinblastine","","Mitosis",0,1
+"Cisplatin","","DNA replication",0,1
+"Cytarabine","","",0,0
+"Docetaxel","","Mitosis",0,1
+"Methotrexate","","DNA replication",0,1
+"Tretinoin","","",0,0
+"Gefitinib","EGFR","EGFR signaling",1,1
+"Navitoclax","BCL2;BCL2L1;BCL2L2","Apoptosis regulation",3,1
+"Vorinostat","","Chromatin histone acetylation",0,1
+"Nilotinib","ABL1","ABL signaling",1,1
+"Refametinib_repl_1014","MAP2K1;MAP2K2","ERK MAPK signaling",2,1
+"CI-1040","MAP2K1;MAP2K2","ERK MAPK signaling",2,1
+"Temsirolimus","MTOR","PI3K/MTOR signaling",1,1
+"Olaparib_repl_1017","PARP1;PARP2","Genome integrity",2,1
+"Veliparib","PARP1;PARP2","Genome integrity",2,1
+"Bosutinib","SRC;ABL1;TEC","",3,0
+"Lenalidomide","CRBN","Protein stability and degradation",1,1
+"Axitinib","PDGFRA;KIT;KDR","RTK signaling",3,1
+"AZD7762","CHEK1;CHEK2","Cell cycle",2,1
+"GW441756","NTRK1","RTK signaling",1,1
+"Lestauritinib","","",0,0
+"SNX-2112","HSP90AA1","Protein stability and degradation",1,1
+"THZ-2-102-1","CDK7","Cell cycle",1,1
+"SB216763","GSK3A;GSK3B","WNT signaling",2,1

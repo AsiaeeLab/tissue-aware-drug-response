@@ -1,0 +1,10 @@
+direction,dataset,partition,tissue_scope,n_drug_columns,n_compounds,n_unique_lines,n_drug_line_pairs,n_rrid_alias,n_tissues
+"CTRP_to_GDSC","gdsc","independent","seen",77,68,388,5112,0,8
+"CTRP_to_GDSC","gdsc","independent","unseen",6,6,214,776,0,6
+"CTRP_to_GDSC","gdsc","shared","seen",77,68,400,23804,0,8
+"GDSC_to_external","ctrp","independent","seen",79,70,359,10951,0,8
+"GDSC_to_external","ctrp","independent","unseen",79,70,327,19385,0,18
+"GDSC_to_external","ctrp","shared","seen",79,70,400,24367,0,8
+"GDSC_to_external","gcsi","independent","seen",17,15,155,1025,0,8
+"GDSC_to_external","gcsi","independent","unseen",17,15,192,1465,0,17
+"GDSC_to_external","gcsi","shared","seen",17,15,295,3381,0,8
